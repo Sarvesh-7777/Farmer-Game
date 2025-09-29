@@ -1,4 +1,4 @@
-# Farmer Harvest — HW2 (Graduate)
+# Farmer Harvest —
 A modular ES6 JavaScript mini‑game where you race an AI farmer to harvest a fixed goal of crops. You select one **Level** (1–5) *before starting*; the timer counts **up from 0** and the round ends the moment either player reaches the goal.
 
 ## How to Run
