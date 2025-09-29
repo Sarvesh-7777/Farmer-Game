@@ -1,0 +1,9 @@
+{
+  "levels": [
+    { "name": "Level 1", "goal": 15,  "spawnEvery": 0.90, "crows": 0, "aiSpeedMult": 0.70 },
+    { "name": "Level 2", "goal": 30,  "spawnEvery": 0.85, "crows": 1, "aiSpeedMult": 0.75 },
+    { "name": "Level 3", "goal": 45,  "spawnEvery": 0.70, "crows": 1, "aiSpeedMult": 0.80 },
+    { "name": "Level 4", "goal": 60,  "spawnEvery": 0.58, "crows": 2, "aiSpeedMult": 0.90 },
+    { "name": "Level 5", "goal": 100, "spawnEvery": 0.48, "crows": 3, "aiSpeedMult": 1.00 }
+  ]
+}

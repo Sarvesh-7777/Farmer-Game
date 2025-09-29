@@ -1,0 +1,18 @@
+:root { --fg:#111; --bg:#fafafa; --ui:#f0f0f0; }
+*{ box-sizing:border-box }
+html,body{
+  height:100%; margin:0; background:var(--bg); color:var(--fg);
+  font-family: system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+  overflow:hidden; /* prevent page scrolling */
+}
+
+#game{ display:block; margin:24px auto 12px; background:white; border:1px solid #ddd; outline:none; }
+#ui{ max-width:880px; margin:0 auto; background:var(--ui); border:1px solid #ddd;
+  padding:8px 12px; border-radius:8px; }
+.row{ display:flex; gap:16px; align-items:center; margin:8px 0; flex-wrap:wrap; }
+button{ padding:6px 12px; border-radius:8px; border:1px solid #ccc; background:white; cursor:pointer; }
+kbd{ background:#eee; border:1px solid #ccc; border-radius:4px; padding:0 4px; }
+
+/* small level toggle buttons */
+#btnLevelDown,#btnLevelUp{ padding:2px 8px; margin-left:6px; border-radius:6px; }
+#btnLevelDown{ opacity:.9 }
